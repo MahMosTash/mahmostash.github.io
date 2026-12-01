@@ -1,25 +1,31 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "stats": {
-    "played": 71,
+    "played": 82,
     "winPct": 100,
-    "currentStreak": 69,
-    "maxStreak": 69,
+    "currentStreak": 80,
+    "maxStreak": 80,
     "distribution": [
       0,
       2,
       14,
-      24,
-      21,
-      10
+      28,
+      25,
+      13
     ]
   },
   "latest": {
-    "puzzle": 1980,
-    "date": "2026-11-20",
+    "puzzle": 1991,
+    "date": "2026-12-01",
     "solved": true,
     "hard": false,
-    "guesses": 4,
-    "rows": []
+    "rows": [
+      "bbybb",
+      "bbbyb",
+      "bgbyy",
+      "bgbbg",
+      "gggbg",
+      "ggggg"
+    ]
   }
 }
