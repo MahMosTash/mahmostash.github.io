@@ -19,7 +19,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="assets/css/style.css?v=202611201527">
+  <link rel="stylesheet" href="assets/css/style.css?v=202612222321">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
   <header class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#top" class="logo mono" aria-label="Back to top">mm<span class="accent">~$</span></a>
-      <nav class="nav-links" aria-label="Sections">
+      <nav class="nav-links" id="nav-links" aria-label="Sections">
         <a href="#questions">Questions</a>
         <a href="#research">Research</a>
         <a href="#work">Industry</a>
@@ -41,6 +41,7 @@
       </nav>
       <div class="nav-tools">
         <button class="icon-btn mono" id="term-open" title="Open terminal ( ` )" aria-label="Open terminal">&gt;_</button>
+        <button class="icon-btn" id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
         <button class="icon-btn" id="theme-toggle" title="Toggle light/dark" aria-label="Toggle theme">◐</button>
       </div>
     </div>
@@ -113,7 +114,7 @@
             <span class="q-n">Q4</span>
             <div>
               <h3>What do economic shocks do to the choices families make?</h3>
-              <p>Inflation shows up in prices, and in whether a child stays in school. I trace macro shocks down to individual choices.</p>
+              <p>Does inflation push children out of school? I linked 190,933 child records to provincial inflation and found no clear relationship. I want to know what a better design would show.</p>
               <p class="q-links"><a href="#research">→ inflation &amp; school attendance</a></p>
             </div>
           </li>
@@ -148,9 +149,9 @@
                   <div class="prior"><svg class="spark" data-kind="regime" viewBox="0 0 100 24" preserveAspectRatio="none"></svg><span class="mono">regime &amp; tail</span></div>
                   <div class="prior"><svg class="spark" data-kind="mixed" viewBox="0 0 100 24" preserveAspectRatio="none"></svg><span class="mono">mixed</span></div>
                 </div>
-                <div class="pipe-arrow mono" aria-hidden="true">→</div>
+                <div class="pipe-arrow mono" aria-hidden="true"><span>→</span></div>
                 <div class="pipe-box">compact TSFM<span class="faint">fixed arch &amp; compute</span></div>
-                <div class="pipe-arrow mono" aria-hidden="true">→<small>zero-shot</small></div>
+                <div class="pipe-arrow mono" aria-hidden="true"><span>→</span><small>zero-shot</small></div>
                 <div class="pipe-box pipe-target mono">realized volatility<span class="faint">unseen real markets</span></div>
               </div>
               <p class="note">Live samples from each prior; click to resample.</p>
@@ -169,6 +170,17 @@
                 under <strong>electricity-grid constraints</strong>. Evaluated on economic performance, grid feasibility, and compute
                 cost against conventional optimization.
               </p>
+            </div>
+          </article>
+
+          <article class="entry reveal">
+            <div class="entry-side">
+              <span>Dec 2026 – now</span>
+              <span class="faint">with Dr. Zhe Liu<br>Imperial Business School</span>
+            </div>
+            <div class="entry-main">
+              <h3>Consumer decision-making</h3>
+              <p>Early-stage empirical research on how people make choices.</p>
             </div>
           </article>
 
@@ -221,7 +233,7 @@
               <h3>Associate Data Product Manager</h3>
               <ul class="bullets">
                 <li><strong>Personalized incentives:</strong> contextual bandits for driver incentives and goal-setting.</li>
-                <li><strong>Incentive fatigue:</strong> showed aggressive incentives can drive burnout; defined metrics for dependency, earnings predictability, and post-incentive activity.</li>
+                <li><strong>Incentive fatigue:</strong> identified aggressive incentives as a possible driver of burnout; defined metrics for dependency, earnings predictability, and post-incentive activity.</li>
                 <li><strong>Driver Voice:</strong> merges Telegram, call-center, ticket, and bug-report data; classifies recurring issues and routes them to the right team.</li>
                 <li><strong>Notification forensics:</strong> traced notification flows in SQL to separate automated from manual incentive messages.</li>
               </ul>
@@ -397,9 +409,9 @@
             <span class="p-tech">LLMs · Docker · Telegram</span>
           </div>
           <a class="project reveal" href="https://github.com/MahMosTash/CA-Project-GPU-Monitor" target="_blank" rel="noopener">
-            <span class="p-kind">infra</span>
+            <span class="p-kind">infra · team of four</span>
             <h3>GPU Resource Monitor <span class="arrow">↗</span></h3>
-            <p>Monitoring and alerts for shared GPUs, with API, web, desktop, and terminal clients.</p>
+            <p>Monitoring and alerts for shared GPUs, with API, web, desktop, and terminal clients. Built with three classmates for Computer Architecture.</p>
             <span class="p-tech">FastAPI · Prometheus · Grafana</span>
           </a>
           <a class="project reveal" href="https://github.com/MahMosTash/MIPS-CPU-Design" target="_blank" rel="noopener">
@@ -611,11 +623,11 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js?v=202611201527" defer></script>
-  <script src="assets/js/market.js?v=202611201527" defer></script>
-  <script src="assets/js/bandit.js?v=202611201527" defer></script>
-  <script src="assets/js/crowd.js?v=202611201527" defer></script>
-  <script src="assets/js/terminal.js?v=202611201527" defer></script>
-  <script src="assets/js/wordle.js?v=202611201527" defer></script>
+  <script src="assets/js/main.js?v=202612222321" defer></script>
+  <script src="assets/js/market.js?v=202612222321" defer></script>
+  <script src="assets/js/bandit.js?v=202612222321" defer></script>
+  <script src="assets/js/crowd.js?v=202612222321" defer></script>
+  <script src="assets/js/terminal.js?v=202612222321" defer></script>
+  <script src="assets/js/wordle.js?v=202612222321" defer></script>
 </body>
 </html>

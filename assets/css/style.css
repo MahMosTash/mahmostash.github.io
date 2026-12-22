@@ -93,7 +93,16 @@ kbd { font: .82em var(--mono); padding: .05em .4em; border-radius: 5px; border: 
 .nav-links a:hover, .nav-links a.active { color: var(--text); }
 .nav-links a.active { box-shadow: inset 0 -2px 0 var(--accent); border-radius: 0; }
 .nav-tools { display: flex; gap: 8px; }
-@media (max-width: 880px) { .nav-links { display: none; } .nav-tools { margin-left: auto; } }
+#menu-toggle { display: none; }
+@media (max-width: 880px) {
+  .nav-tools { margin-left: auto; }
+  .nav-tools .icon-btn { width: 40px; height: 40px; }
+  #menu-toggle { display: grid; }
+  .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 8px 24px 14px; background: var(--bg); border-bottom: 1px solid var(--line); font-size: 1rem; }
+  .nav-links.open { display: grid; grid-template-columns: 1fr 1fr; max-height: calc(100svh - var(--nav-h)); overflow-y: auto; }
+  .nav-links a { padding: 11px 0; }
+  .nav-links a.active { box-shadow: none; color: var(--accent); }
+}
 
 /* ───────── hero ───────── */
 .hero {
@@ -157,7 +166,7 @@ kbd { font: .82em var(--mono); padding: .05em .4em; border-radius: 5px; border: 
 .entry-side a { color: var(--accent); text-decoration: none; }
 .entry-main p { color: var(--muted); }
 .entry-main h3 { font-size: 1.22rem; }
-@media (max-width: 760px) { .entry { grid-template-columns: 1fr; gap: 10px; } .entry-side br { display: none; } }
+@media (max-width: 760px) { .entry { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
 
 .pipeline { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding: 18px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); overflow-x: auto; }
 .pipe-col { display: grid; gap: 6px; flex: none; }
@@ -170,6 +179,10 @@ kbd { font: .82em var(--mono); padding: .05em .4em; border-radius: 5px; border: 
 .pipe-box { display: grid; gap: 4px; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--cool); text-align: center; font-size: .8rem; flex: none; }
 .pipe-box span { font-size: .66rem; }
 .pipe-target { border-color: var(--accent); }
+@media (max-width: 760px) {
+  .pipeline { flex-direction: column; align-items: stretch; gap: 10px; }
+  .pipe-arrow span { transform: rotate(90deg); }
+}
 
 /* ───────── teaching ───────── */
 .teach-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: start; }

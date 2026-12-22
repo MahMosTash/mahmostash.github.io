@@ -41,6 +41,16 @@
   }, { rootMargin: '-45% 0px -50% 0px' });
   $$('main > section').forEach((s) => secObs.observe(s));
 
+  /* ── phone menu ── */
+  const menuBtn = $('#menu-toggle'), menu = $('#nav-links');
+  const setMenu = (open) => { menu.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', String(open)); };
+  menuBtn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('click', (e) => { if (!navEl.contains(e.target)) setMenu(false); });
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+
   /* ── reveal on scroll ── */
   if ('IntersectionObserver' in window && !reduceMotion) {
     const ro = new IntersectionObserver((entries) => {
