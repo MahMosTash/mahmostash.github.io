@@ -58,7 +58,7 @@ Q4  What do economic shocks do to the choices families make?`,
 github    <a href="${LINKS.github}" target="_blank" rel="noopener">github.com/mahmostash</a>
 linkedin  <a href="${LINKS.linkedin}" target="_blank" rel="noopener">linkedin.com/in/mahdyar-mostashar-279aaa287</a>`,
   };
-  const PROJECTS = ['finformer', 'inflation-school-attendance', 'fpl-decision-model', 'ops-assistant', 'gpu-monitor', 'mips-cpu', 'neo-git', 'area-measurement-cv', 'justiceflow'];
+  const PROJECTS = ['pingeer', 'finformer', 'inflation-school-attendance', 'fpl-decision-model', 'ops-assistant', 'gpu-monitor', 'mips-cpu', 'neo-git', 'area-measurement-cv', 'justiceflow'];
 
   const NEOFETCH = `<span class="hl">   __  __ __  __ </span>   <span class="hl">mahdyar</span>@<span class="hl">sharif</span>
 <span class="hl">  |  \\/  |  \\/  |</span>   ──────────────

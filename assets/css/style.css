@@ -237,6 +237,8 @@ kbd { font: .82em var(--mono); padding: .05em .4em; border-radius: 5px; border: 
 .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .project { display: flex; flex-direction: column; padding: 24px; background: var(--bg); text-decoration: none; color: inherit; transition: background .25s; }
 a.project:hover { background: var(--surface); color: inherit; }
+.project-wide { grid-column: 1 / -1; }
+.project-wide p { max-width: 68ch; }
 .project h3 { font-size: 1.05rem; }
 .project .arrow { color: var(--faint); font-weight: 400; transition: color .2s, transform .2s; display: inline-block; }
 a.project:hover .arrow { color: var(--accent); transform: translate(2px, -2px); }
